@@ -1,4 +1,4 @@
-# Tietotuvan määritelmä
+# Tietoturvan määritelmä
 
 Tietoturvan klassiseen määritelmään kuuluu 3 osa-aluetta:
 1. Luottamuksellisuus (Confidentality)
