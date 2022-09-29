@@ -35,6 +35,14 @@ Palvelutunnukset voidaan luoda [tämän tiedoston avulla](https://github.com/Joo
 Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö `SQL Server`, joka sallii sisääntulevan liikenteen `TCP`-porttiin `1433`.
 | Name | Group | Profile | Enabled | Action | Override | Program | Local Address | Remote Address | Protocol | Local Port | Remote Port | Authorized Users | Authorized Computers | Authorized Local Principals | Local User Owner | Application Package |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| SQL Server |  | Domain | Yes | Allow | No | Any | Any | Any | TCP | 1433 | Any | Any | Any | Any | Any | Any |
+SQL Server |  | Domain | Yes | Allow | No | Any | Any | Any | TCP | 1433 | Any | Any | Any | Any | Any | Any
 
 Palomuurisäännön asetukset löytyvät [täältä](https://github.com/JoonasPitk/Kyberturva2/blob/main/docs/FirewallRuleSQLServer.txt).
+
+## SQL Server  -protokollat
+Palvelimella on käytössä seuraavat protokollat:
+| Protocol Name | Status |
+|---|---|
+Shared Memory | Enabled
+Named Pipes | Enabled
+TCP/IP | Enabled
